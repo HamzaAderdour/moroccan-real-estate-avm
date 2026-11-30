@@ -1,0 +1,12 @@
+{
+  "title_en": "Moroccan Real Estate Automated Valuation Model",
+  "title_fr": "Modèle automatisé d’évaluation immobilière au Maroc",
+  "category": "academic",
+  "domain": "Machine Learning & Valuation",
+  "metrics": [
+    "30,000+ Property Records",
+    "R² = 0.95 (Random Forest)",
+    "Ridge & Lasso Regularization"
+  ],
+  "featured_order": 6
+}
