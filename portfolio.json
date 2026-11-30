@@ -4,9 +4,9 @@
   "category": "academic",
   "domain": "Machine Learning & Valuation",
   "metrics": [
-    "30,000+ Property Records",
-    "R² = 0.95 (Random Forest)",
-    "Ridge & Lasso Regularization"
+    "30,000 Synthetic Property Records",
+    "Test R²: 0.950 Ridge",
+    "Test R²: 0.946 Random Forest"
   ],
   "featured_order": 6
 }
