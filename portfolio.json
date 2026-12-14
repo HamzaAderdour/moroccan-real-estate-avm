@@ -10,5 +10,7 @@
   ],
   "featured_order": 6,
   "display_title": "Moroccan Real Estate Automated Valuation Model",
-  "cover_image": "assets/cover.jpg"
+  "cover_image": "assets/cover.jpg",
+  "domain_fr": "Machine Learning & Data Science",
+  "summary_fr": "Modèle d’estimation immobilière au Maroc (Ridge, Lasso, Random Forest) entraîné sur 30 000 biens synthétiques."
 }
